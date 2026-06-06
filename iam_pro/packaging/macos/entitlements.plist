@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Allow the app to send Apple Events (needed for Apple Mail automation) -->
+    <key>com.apple.security.automation.apple-events</key>
+    <true/>
+    <!-- Allow reading/writing the user data directory -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+    <!-- Standard network client access (future-proofing) -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+</dict>
+</plist>
